@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Spark & Hadoop
+spark-warehouse/
+derby.log
+metastore_db/
+*.crc
+_SUCCESS
+
+# Generated data & outputs (keep folder structure)
+data/generated/*.csv
+data/generated/*.json
+data/processed/*
+output/csv/*
+output/parquet/*
+output/reports/*
+output/quality/*
+logs/*.log
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.DS_Store

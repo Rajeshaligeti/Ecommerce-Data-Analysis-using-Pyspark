@@ -1,0 +1,125 @@
+/* Custom professional BI styling for Dash + Bootstrap Dashboard */
+body {
+    background-color: #f1f5f9;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #0f172a;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 250px;
+    padding: 1.5rem 1rem;
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 4px 0 18px rgba(15, 23, 42, 0.15);
+}
+
+.sidebar-brand {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #38bdf8;
+    margin-bottom: 0.25rem;
+}
+
+.sidebar-subtitle {
+    font-size: 0.78rem;
+    color: #94a3b8;
+    margin-bottom: 1.25rem;
+}
+
+.nav-pills .nav-link {
+    color: #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 0.35rem;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    transition: all 0.15s ease-in-out;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: rgba(56, 189, 248, 0.14);
+    color: #ffffff;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #2563eb;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 1.5rem 2rem;
+}
+
+.kpi-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    border-left: 4px solid #2563eb;
+    transition: transform 0.15s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+}
+
+.kpi-title {
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.kpi-value {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0.25rem;
+}
+
+.chart-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+}
+
+.filter-bar {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    margin-bottom: 1.5rem;
+}
+
+.log-box {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.82rem;
+    padding: 1rem;
+    border-radius: 8px;
+    max-height: 420px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 992px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+    .main-content {
+        margin-left: 0;
+        padding: 1rem;
+    }
+}
